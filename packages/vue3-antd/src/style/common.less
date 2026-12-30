@@ -1,5 +1,6 @@
-// 通用渐变背景
-.shadow-bg-wrapper {
+.speed-sheet {
+  // 通用渐变背景
+  .shadow-bg-wrapper {
   min-width: 28px;
   height: 28px;
   padding: 5px;
@@ -170,7 +171,7 @@
   border-radius: 8px !important;
 }
 
-.fullscreen {
+  &.fullscreen {
   .ant-modal-content {
     border-radius: 0px !important;
   }
@@ -205,8 +206,8 @@
   }
 }
 
-// 支持带有check勾选的select弹出项
-.popover-check-dropdown {
+  // 支持带有check勾选的select弹出项
+  &.popover-check-dropdown {
   .ant-select-item {
     line-height: initial;
     padding-left: 0;
@@ -239,7 +240,7 @@ span {
   box-sizing: border-box;
 }
 
-.toolbar-popover-wrapper {
+  &.toolbar-popover-wrapper {
   .ant-popover-inner {
     border-radius: 4px;
     padding: 0;
@@ -253,11 +254,12 @@ li {
   padding: 0;
 }
 
-.ant-divider.menu-divider {
-  &.ant-divider-vertical {
-    height: 1em;
-    border-inline-start: 1px solid rgba(5, 5, 5, 0.1);
-  }
+  .ant-divider.menu-divider {
+    &.ant-divider-vertical {
+      height: 1em;
+      border-inline-start: 1px solid rgba(5, 5, 5, 0.1);
+    }
 
-  margin: 0 4px;
+    margin: 0 4px;
+  }
 }

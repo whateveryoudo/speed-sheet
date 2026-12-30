@@ -4,7 +4,7 @@
     class="w-[80px] shadow-ant-select"
     :value="currentFontSize"
     :disabled="!editableCpt"
-    popup-class-name="popover-check-dropdown"
+    popup-class-name="speed-sheet popover-check-dropdown"
     :options="fontSizeOptions"
     @change="handleChange"
   >
