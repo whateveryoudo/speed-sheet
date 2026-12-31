@@ -290,7 +290,7 @@ defineExpose({
       trigger="hover"
       placement="topLeft"
       :overlay-inner-style="{ padding: 0 }"
-      overlay-class-name="sheet-tab-list-popover"
+      overlay-class-name="speed-sheet sheet-tab-list-popover"
     >
       <template #content>
         <ul class="sheet-tab-list">
@@ -395,7 +395,7 @@ defineExpose({
                 :trigger="['click']"
                 placement="topLeft"
                 :destroy-popup-on-hide="false"
-                overlay-class-name="sheet-tab-menu-dropdown-overlay"
+                overlay-class-name="speed-sheet sheet-tab-menu-dropdown-overlay"
                 @update:open="(open: boolean) => onMenuOpenChange(tab.id, open)"
               >
                 <span

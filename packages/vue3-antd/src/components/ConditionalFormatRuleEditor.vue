@@ -108,7 +108,7 @@
           trigger="click"
           placement="bottomRight"
           :overlay-inner-style="{ padding: 0 }"
-          overlay-class-name="sheet-cf-databar-popover"
+          overlay-class-name="speed-sheet sheet-cf-databar-popover"
         >
           <template #content>
             <div class="lake-sheet-toolbar-image-chose-wrapper">

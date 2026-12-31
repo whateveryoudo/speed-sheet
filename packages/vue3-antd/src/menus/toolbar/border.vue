@@ -11,7 +11,7 @@
 
       <!-- Dropdown Popover for Border Types, Color, Style -->
       <a-popover v-if="!disableMenu" v-model:open="popoverOpen" trigger="click" placement="bottomLeft"
-        overlay-class-name="sheet-border-popover-wrapper">
+        overlay-class-name="speed-sheet sheet-border-popover-wrapper">
         <template #content>
           <div class="sheet-border-panel">
             <!-- 10 Border Types Grid -->
@@ -25,7 +25,7 @@
             <div class="border-divider" />
 
             <!-- Line Color Option -->
-            <a-popover trigger="click" placement="rightTop" overlay-class-name="color-board-popover-wrapper">
+            <a-popover trigger="click" placement="rightTop" overlay-class-name="speed-sheet color-board-popover-wrapper">
               <template #content>
                 <ColorBoard :cur-color="curColor" show-default @pick="onPickColor" />
               </template>
@@ -39,7 +39,7 @@
             </a-popover>
 
             <!-- Line Style Option -->
-            <a-popover trigger="click" placement="rightTop" overlay-class-name="border-style-popover-wrapper">
+            <a-popover trigger="click" placement="rightTop" overlay-class-name="speed-sheet border-style-popover-wrapper">
               <template #content>
                 <div class="border-styles-list">
                   <div v-for="s in styleOptions" :key="s.style" class="border-style-item"

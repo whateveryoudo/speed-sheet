@@ -11,7 +11,7 @@
       :z-index="1100"
       :arrow="false"
       :get-popup-container="getPopupContainer"
-      overlay-class-name="formula-menu-hint-popover"
+      overlay-class-name="speed-sheet formula-menu-hint-popover"
     >
       <template #content>
         <div class="formula-menu-hint">

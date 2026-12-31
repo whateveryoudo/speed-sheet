@@ -4,7 +4,7 @@
     trigger="click"
     placement="bottomLeft"
     :disabled="disableMenu"
-    overlay-class-name="sheet-valign-dropdown"
+    overlay-class-name="speed-sheet sheet-valign-dropdown"
   >
     <s-keymap-tip :title="disableMenu ? null : t('toolbar.verticalAlign')">
       <a-button

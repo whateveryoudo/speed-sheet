@@ -1,6 +1,6 @@
 <template>
   <a-dropdown v-model:open="menuOpen" :trigger="['click']" :disabled="!editableCpt"
-    overlay-class-name="formula-menu-dropdown">
+    overlay-class-name="speed-sheet formula-menu-dropdown">
     <s-keymap-tip :title="editableCpt ? t('toolbar.formula') : null">
       <a-button type="text" class="shadow-btn-wrapper" :disabled="!editableCpt">
         <s-icon-font type="icon-kl-formula" />

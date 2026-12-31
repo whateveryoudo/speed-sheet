@@ -1,5 +1,5 @@
 <template>
-  <a-dropdown v-model:open="open" :trigger="['click']" :disabled="!editableCpt">
+  <a-dropdown v-model:open="open" :trigger="['click']" :disabled="!editableCpt" overlay-class-name="speed-sheet">
     <a-tooltip title="插入">
       <a-button type="text" class="shadow-btn-wrapper" :disabled="!editableCpt">
         <plus-circle-filled class="text-[16px] text-[var(--speed-toolbar-icon-color)]" />
@@ -9,7 +9,7 @@
       <a-menu class="sheet-insert-menu min-w-[200px]" @click="onMenuClick">
         <template v-for="(group, gi) in menuGroups" :key="group.key">
           <template v-for="item in group.children" :key="item.key">
-            <a-sub-menu v-if="item.key === 'formula'" key="formula" popup-class-name="sheet-insert-formula-sub">
+            <a-sub-menu v-if="item.key === 'formula'" key="formula" popup-class-name="speed-sheet sheet-insert-formula-sub">
               <template #title>
                 <span class="sheet-insert-menu-item__inner">
 

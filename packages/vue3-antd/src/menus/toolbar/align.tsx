@@ -83,7 +83,7 @@ export default defineComponent({
     return () => (
       <Popover
         v-model:open={open.value}
-        overlayClassName="align-popover-wrapper"
+        overlayClassName="speed-sheet align-popover-wrapper"
         trigger="click"
         placement={props.placement}
         content={

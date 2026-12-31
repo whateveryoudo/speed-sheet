@@ -3,7 +3,7 @@
     v-model:open="open"
     :trigger="['click']"
     :disabled="!editableCpt"
-    overlay-class-name="sheet-cf-dropdown"
+    overlay-class-name="speed-sheet sheet-cf-dropdown"
   >
     <s-keymap-tip :title="editableCpt ? t('conditionalFormat.title') : null">
       <a-button type="text" class="shadow-btn-wrapper" :disabled="!editableCpt">

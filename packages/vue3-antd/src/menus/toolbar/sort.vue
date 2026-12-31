@@ -4,7 +4,7 @@
     trigger="click"
     placement="bottomLeft"
     :disabled="disableMenu"
-    overlay-class-name="sheet-sort-dropdown"
+    overlay-class-name="speed-sheet sheet-sort-dropdown"
   >
     <s-keymap-tip :title="disableMenu ? null : t('toolbar.sort')">
       <a-button

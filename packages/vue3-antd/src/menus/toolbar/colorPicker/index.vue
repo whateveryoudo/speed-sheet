@@ -1,7 +1,7 @@
 <template>
   <a-popover
     v-if="!disabled"
-    overlay-class-name="color-board-popover-wrapper"
+    overlay-class-name="speed-sheet color-board-popover-wrapper"
     trigger="click"
     placement="bottomLeft"
   >

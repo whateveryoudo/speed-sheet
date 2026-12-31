@@ -1,6 +1,6 @@
 <template>
   <a-dropdown v-model:open="open" :trigger="['click']" :disabled="!editableCpt"
-    overlay-class-name="sheet-freeze-dropdown">
+    overlay-class-name="speed-sheet sheet-freeze-dropdown">
     <s-keymap-tip :title="editableCpt ? '冻结' : null">
       <a-button type="text" :class="['shadow-btn-wrapper', freezeActive ? 'is-active' : '']" :disabled="!editableCpt">
         <s-icon-font type="icon-kl-freezerowcoloum" :size="16" />
